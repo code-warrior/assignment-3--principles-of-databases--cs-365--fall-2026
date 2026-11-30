@@ -22,7 +22,7 @@ JOIN faculty_phone AS fp ON f.email = fp.email
 WHERE f.department = @cs 
 ORDER BY Name;
 
--- Question 4 _______COMEBACK TO_______
+-- Question 4
 SELECT DISTINCT CONCAT(f.first_name, ' ', f.last_name) AS Name, 
   f.department AS Department, CONCAT(r.building, ' ', r.number) AS Location,
   fp.extension AS Extension 
