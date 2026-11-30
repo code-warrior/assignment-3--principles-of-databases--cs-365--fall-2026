@@ -48,7 +48,7 @@ VALUES
 (@russell, 45),
 (@sahay, 100),
 (@sawruk, 72),
-(@seddighikhavidak, 2),
+(@seddighikhavidak, 92),
 (@shen, 95),
 (@shertukde, 117),
 (@shuman, 96),
@@ -71,4 +71,4 @@ VALUES
 (@fang, 103),
 (@moslehpour, 123),
 (@slaboch, 121),
-(@tatoglu, 106);
+(@tatoglu, 112);
